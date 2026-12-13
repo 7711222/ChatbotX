@@ -18,7 +18,7 @@
     "@ai-sdk/mcp": "^2.0.32",
     "@base-ui/react": "^1.6.0",
     "@bull-board/api": "^8.1.2",
-    "@bull-board/hono": "^8.1.2",
+    "@bull-board/hono": "^9.14.0",
     "@bull-board/ui": "^8.1.2",
     "@chatbotx.io/ai": "workspace:*",
     "@chatbotx.io/analytics": "workspace:*",
